@@ -1,0 +1,43 @@
+.color-red {
+  color: red;
+}
+#color-green {
+  color: green;
+}
+.div1 {
+  background-color: green;
+  width: 200px;
+  height: 100px;
+}
+.div2 {
+  background-image: url(image/imange1.jpg);
+  width: 1100px;
+  height: 800px;
+  background-size: cover;
+  background-position: top left;
+  background-repeat: no-repeat;
+  border: 5px solid #000;
+  background-attachment: fixed;
+}
+.e1 {
+  width: 500px;
+  height: 100px;
+  background-color: green;
+  border: 5px solid black;
+  margin: 50px;
+  text-align: center;
+}
+.e2 {
+  width: 500px;
+  height: 100px;
+  background-color: red;
+  border: 5px dashed black;
+  margin: 50px;
+  text-align: center;
+}
+.font {
+  font-size: 30px;
+  font-family: "Roboto", sans-serif;
+  text-transform: uppercase;
+  font-weight: 900;
+}
